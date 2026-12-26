@@ -29,6 +29,6 @@
 		"vite": "8.4.5",
 		"vite-plugin-static-copy": "4.1.1",
 		"vitest": "5.1.2",
-		"wrangler": "4.176.2"
+		"wrangler": "4.177.0"
 	}
 }
